@@ -1,5 +1,5 @@
 /*
-24_insert_individual_test_data.sql
+29_insert_individual_test_data.sql
 Andrew Filson, Alyssa Hunsdale Rydzanicz, Ambar Cerino Rodriguez, Ishaan Malhotra
 December 1st, 2026
 INFT2101 LRCH database system

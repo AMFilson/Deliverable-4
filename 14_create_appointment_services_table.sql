@@ -11,11 +11,11 @@ INFT2101 LRCH database system
 DROP TABLE IF EXISTS appointment_services CASCADE;
 
 CREATE TABLE appointment_services ( 
-    appointment_service_id INT PRIMARY KEY,
+    appointment_service_id BIGINT PRIMARY KEY,
     -- appointment services info
-    service_details VARCHAR(100) NOT NULL,
-    appointment_id INT NOT NULL,
-    item_id INT NOT NULL,
+    service_details VARCHAR(255) NOT NULL,
+    appointment_id BIGINT NOT NULL,
+    item_id BIGINT NOT NULL,
   
     CONSTRAINT fk_appointment_id FOREIGN KEY (appointment_id) 
         REFERENCES appointment(appointment_id) ON DELETE CASCADE,

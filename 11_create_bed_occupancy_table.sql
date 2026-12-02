@@ -1,5 +1,5 @@
 /*
-04_create_bed_occupancy_table.sql
+11_create_bed_occupancy_table.sql
 Andrew Filson, Alyssa Hunsdale Rydzanicz, Ambar Cerino Rodriguez, Ishaan Malhotra
 December 1st, 2026
 INFT2101 LRCH database system
@@ -11,13 +11,13 @@ INFT2101 LRCH database system
 DROP TABLE IF EXISTS bed_occupancy CASCADE;
 
 CREATE TABLE bed_occupancy( 
-    bed_occupancy_id INT PRIMARY KEY,
+    bed_occupancy_id BIGINT PRIMARY KEY,
     -- occupancy info
-    reason_for_occupancy VARCHAR(50) NOT NULL,
+    reason_for_occupancy VARCHAR(255) NOT NULL,
     bed_occupancy_start_date DATE NOT NULL,
-    bed_occupancy_end_date DATE NOT NULL,
-    bed_id INT NOT NULL,
-    appointment_id INT NOT NULL,
+    bed_occupancy_end_date DATE NULL,
+    bed_id BIGINT NOT NULL,
+    appointment_id BIGINT NOT NULL,
     
     CONSTRAINT fk_bed_id FOREIGN KEY (bed_id) 
         REFERENCES bed(bed_id) ON DELETE CASCADE,

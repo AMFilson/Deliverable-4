@@ -1,13 +1,13 @@
 /*
-18_insert_room_data.sql
+31_insert_invoice_data.sql
 Andrew Filson, Alyssa Hunsdale Rydzanicz, Ambar Cerino Rodriguez, Ishaan Malhotra
 December 1st, 2026
 INFT2101 LRCH database system
 Data produced with Gemini 4.0 Hydrogen
 */
 
-INSERT INTO room (room_id, room_status, hospital_unit, room_number, item_id) VALUES
+INSERT INTO invoice (invoice_id, invoice_date, date_paid, appointment_id) VALUES
 
-    ();
-    ();
+    (),
+    (),
     ();
