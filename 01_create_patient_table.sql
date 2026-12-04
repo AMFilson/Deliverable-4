@@ -26,6 +26,6 @@ CREATE TABLE patient(
     patient_email VARCHAR(255) UNIQUE NOT NULL,
     patient_emergency_contact_phone CHAR(12) NOT NULL,
     health_card_num VARCHAR(12) NOT NULL,
-    allergies VARCHAR(100) NULL
+    allergies VARCHAR(255) NULL
     
 );
