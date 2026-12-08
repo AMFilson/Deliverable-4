@@ -17,6 +17,7 @@ CREATE TABLE appointment (
     appointment_discharge_date DATE NULL,
     patient_id BIGINT NOT NULL,
     staff_id BIGINT NOT NULL,
+    -- ensures FK references of staff_id in child tables are only those of physicians
     staff_role VARCHAR(50) NOT NULL DEFAULT 'Physician' CHECK (staff_role = 'Physician'),
     
     CONSTRAINT fk_patient_id FOREIGN KEY (patient_id) 

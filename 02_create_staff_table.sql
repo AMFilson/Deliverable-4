@@ -18,8 +18,10 @@ CREATE TABLE staff (
     staff_birth_date DATE NOT NULL,
     -- had to switch from 'role' to staff_role, seems like role is a special word in sql
     staff_role VARCHAR(50) NOT NULL
+        -- Restricts the value of staff_role to one of the following:
         CHECK (staff_role IN ('Physician', 'Nurse', 'Lab Technician', 'Receptionist', 'Administration')),
     staff_phone_number VARCHAR(12) NOT NULL,
+    -- ensures staff_email is unique across the table
     staff_email VARCHAR(255) UNIQUE NOT NULL,
     staff_street_add VARCHAR(255) NOT NULL,
     staff_city VARCHAR(40) NOT NULL,    
@@ -28,10 +30,10 @@ CREATE TABLE staff (
     staff_country VARCHAR(20) NOT NULL,
     staff_sin CHAR(9) NOT NULL,
 
-    -- Adding a unique constraint here so that I can ensure anytime
+    -- Adding a unique constraint here for foreign table references
     -- staffid is referenced as a foreign key, 
     -- that the record is always of a physicians staff id, and not some other role
     CONSTRAINT staff_id_physicians UNIQUE (staff_id, staff_role)
     -- The constraint is checked in any table that references
-    -- staff id as a FK
+    -- staff id of pfysicians eclusively may serve as a foreign key
 ); 
