@@ -32,3 +32,5 @@ JOIN staff ON appointment.staff_id = staff.staff_id
 -- List all patient records, any appointments they've had so far 
 -- and the physician who they had the appointment with
 ORDER BY patient.patient_id, appointment.appointment_id;
+
+SELECT * FROM staff;

@@ -14,7 +14,7 @@ December 1st, 2026
 INFT2101 LRCH database system
 Data produced with Gemini 4.0 Hydrogen
 */
-
+SET IDENTITY_INSERT patient ON;
 INSERT INTO patient (patient_id, patient_first_name, patient_last_name, patient_birth_date, patient_sex, patient_street_add, patient_city, patient_province, patient_postal_code, patient_country, patient_phone, patient_email, patient_emergency_contact_phone, health_card_num, allergies) VALUES
     (1, 'Grace', 'White', '2003-12-17', 'F', '348 Taunton Rd W', 'Pickering', 'ON', 'L1V3G5', 'Canada', '905-555-1626', 'grace.white1@example.ca', '905-555-8440', '4614431600WY', NULL),
     (2, 'Jack', 'Stewart', '1970-08-05', 'M', '1971 Kingston Rd', 'Uxbridge', 'ON', 'L9P6T9', 'Canada', '905-555-2734', 'jack.stewart2@example.ca', '905-555-9374', '2890250443JK', 'Penicillin'),
@@ -96,7 +96,7 @@ INSERT INTO patient (patient_id, patient_first_name, patient_last_name, patient_
     (78, 'Lily', 'Walker', '1988-01-23', 'F', '589 Wilson Rd S, Unit 195', 'Pickering', 'ON', 'L1V9G3', 'Canada', '905-555-5673', 'lily.walker78@example.ca', '905-555-2600', '7950177506PH', NULL),
     (79, 'Arjun', 'Johansson', '1952-08-25', 'M', '11 Mary St N, Unit 252', 'Oshawa', 'ON', 'L1K3P4', 'Canada', '905-555-7771', 'arjun.johansson79@example.ca', '905-555-6947', '1163099009ET', 'Sulfa drugs'),
     (80, 'Benjamin', 'Gallagher', '1966-01-18', 'M', '1021 Brock St N', 'Whitby', 'ON', 'L1P5Y5', 'Canada', '905-555-4634', 'benjamin.gallagher80@example.ca', '905-555-1217', '2261756635KH', 'Aspirin');
-
+    SET IDENTITY_INSERT patient OFF;
 /*
 18_insert_staff_data.sql
 Andrew Filson, Alyssa Hunsdale Rydzanicz, Ambar Cerino Rodriguez, Ishaan Malhotra
