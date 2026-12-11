@@ -14,6 +14,10 @@ December 1st, 2026
 INFT2101 LRCH database system
 Data produced with Gemini 4.0 Hydrogen
 */
+
+-- I setup explicid patient ID inserts here rather than letting them auto populate
+-- Hence the requirement for the IDENTITY_INSERT else, I could just replace the explicit id's
+-- with Keyword DEFAULT, or omit the field entirely in my insert statements
 SET IDENTITY_INSERT patient ON;
 INSERT INTO patient (patient_id, patient_first_name, patient_last_name, patient_birth_date, patient_sex, patient_street_add, patient_city, patient_province, patient_postal_code, patient_country, patient_phone, patient_email, patient_emergency_contact_phone, health_card_num, allergies) VALUES
     (1, 'Grace', 'White', '2003-12-17', 'F', '348 Taunton Rd W', 'Pickering', 'ON', 'L1V3G5', 'Canada', '905-555-1626', 'grace.white1@example.ca', '905-555-8440', '4614431600WY', NULL),
